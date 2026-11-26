@@ -1,87 +1,60 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vaardigheden | Rayane</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaardigheden - Rayane</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
-  <!-- Het menu staat op elke pagina. -->
-  <header class="header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Rayane, naar de homepage">R</a>
-      <button id="menu-button" class="menu-button" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
-      <nav id="nav-links" class="nav-links" aria-label="Hoofdnavigatie">
-        <a href="index.html">Home</a>
-        <a href="vaardigheden.html" aria-current="page">Vaardigheden</a>
-        <a href="projecten.html">Projecten</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <button id="theme-button" class="theme-button" type="button" aria-label="Wissel tussen licht en donker" aria-pressed="false">☾</button>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="page-title">
-      <h1>Mijn vaardigheden</h1>
-      <p>Dit zijn de tools die ik gebruik om mijn games te maken.</p>
-    </section>
-    <section class="section">
-      <h2>Waar ik mee werk</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Roblox</h3>
-          <p>Ik maak games op Roblox, zoals Slice Fruits, Pyroblox en Dig for Diamonds.</p>
-        </article>
-        <article class="card">
-          <h3>Lua scripting</h3>
-          <p>Ik schrijf scripts in Lua voor mijn Roblox-games.</p>
-        </article>
-        <article class="card">
-          <h3>Blender</h3>
-          <p>Ik gebruik Blender om 3D-modellen te maken.</p>
-        </article>
-      </div>
-      <p>Naast het maken van games houd ik ook van voetbal.</p>
-    </section>
-    <section class="section">
-      <h2>Mijn overzicht</h2>
-      <div class="table-wrap">
-        <table>
-          <caption>Tools en wat ik ermee doe</caption>
-          <thead><tr><th>Onderdeel</th><th>Tool</th><th>Wat ik doe</th></tr></thead>
-          <tbody>
-            <tr><td>Games</td><td>Roblox</td><td>Games maken</td></tr>
-            <tr><td>Programmeren</td><td>Lua</td><td>Scripts schrijven</td></tr>
-            <tr><td>3D</td><td>Blender</td><td>3D-modellen maken</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div><a href="contact.html">Contact</a><br><a href="index.html#over-mij">Over mij</a></div>
-      <p>Copyright © 2026 Rayane</p>
-    </div>
-  </footer>
-
-  <!-- Deze melding is een voorbeeld voor het schoolproject. -->
-  <div id="cookie-box" class="cookie-box">
-    <div class="container cookie-inner">
-      <div>
-        <strong>Cookiekeuze</strong>
-        <p>Deze site gebruikt een cookie om je keuze te onthouden. Er zijn geen advertentiecookies.</p>
-      </div>
-      <div class="cookie-buttons">
-        <button id="cookie-reject" type="button">Weigeren</button>
-        <button id="cookie-accept" type="button">Accepteren</button>
-      </div>
-    </div>
-  </div>
+<body class="dark-mode">
+    <header>
+        <p class="logo">R</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="vaardigheden.html">Vaardigheden</a>
+            <a href="projecten.html">Projecten</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="thema-knop" type="button" aria-pressed="true" hidden>Donkere modus</button>
+    </header>
+    <main>
+<section class="pagina">
+<h1>Mijn vaardigheden</h1>
+<p>Ik leer websites maken en oefen met de volgende onderdelen:</p>
+<table>
+<caption>Waar ik mee oefen</caption>
+<thead>
+<tr>
+<th>Onderdeel</th>
+<th>Wat ik ermee maak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTML</td>
+<td>Tekst, links en de indeling van een pagina</td>
+</tr>
+<tr>
+<td>Tabellen</td>
+<td>Gegevens netjes laten zien</td>
+</tr>
+<tr>
+<td>Formulieren</td>
+<td>Invoervelden maken</td>
+</tr>
+<tr>
+<td>CSS</td>
+<td>Websites opmaken en indelen</td>
+</tr>
+</tbody>
+</table>
+</section>
+</main>
+<footer>
+<p>Gemaakt door Rayane &copy; 2026</p>
+<a href="contact.html">Contact</a> | <a href="mailto:elaray724@gmail.com">elaray724@gmail.com</a>
+</footer>
 </body>
 </html>
 

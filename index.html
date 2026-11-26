@@ -1,98 +1,90 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Rayane</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio van Rayane</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
-  <!-- Het menu staat op elke pagina. -->
-  <header class="header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Rayane, naar de homepage">R</a>
-      <button id="menu-button" class="menu-button" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
-      <nav id="nav-links" class="nav-links" aria-label="Hoofdnavigatie">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="vaardigheden.html">Vaardigheden</a>
-        <a href="projecten.html">Projecten</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <button id="theme-button" class="theme-button" type="button" aria-label="Wissel tussen licht en donker" aria-pressed="false">☾</button>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Over mij en een afbeelding staan naast elkaar. -->
-    <section class="hero" id="over-mij">
-      <div class="hero-text">
-        <h1>Hoi, ik ben Rayane</h1>
-        <p id="greeting">Welkom</p>
-        <p>Ik maak games op Roblox. Ik vind gamedevelopment leuk en houd ook van voetbal.</p>
-        <p>Voor mijn games gebruik ik Lua om scripts te schrijven en Blender om 3D-modellen te maken. Hieronder zie je drie van mijn projecten.</p>
-
-        <!-- Controleer de voorlopige deadline bij de docent. -->
-        <div class="countdown">
-          <p>Voorlopige deadline: 18 december 2026</p>
-          <div class="count-box" aria-label="Tijd tot de voorlopige deadline">
-            <span><strong id="days">00</strong> dagen</span>
-            <span><strong id="hours">00</strong> uren</span>
-            <span><strong id="minutes">00</strong> min</span>
-            <span><strong id="seconds">00</strong> sec</span>
-          </div>
+<body class="dark-mode">
+    <header>
+        <p class="logo">R</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="vaardigheden.html">Vaardigheden</a>
+            <a href="projecten.html">Projecten</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="thema-knop" type="button" aria-pressed="true" hidden>Donkere modus</button>
+    </header>
+    <aside id="cookie-melding" aria-label="Cookiemelding" hidden>
+        <p>Deze site gebruikt een cookie om je keuze te onthouden.</p>
+        <div>
+            <button id="cookie-accepteren" type="button">Accepteren</button>
+            <button id="cookie-sluiten" type="button">Sluiten</button>
         </div>
-      </div>
-      <div class="hero-image">
-        <img class="hero-photo" src="afbeeldingen/pyroblox.png" alt="Afbeelding van mijn Roblox-game Pyroblox">
-      </div>
-    </section>
-
-    <!-- De drie blokken onder de introductie. -->
-    <section class="section home-projects" aria-label="Mijn projecten">
-      <h2>Mijn projecten</h2>
-      <div class="cards">
-        <article class="card home-card">
-          <img class="project-image" src="afbeeldingen/slice-fruits.png" alt="Afbeelding van Slice Fruits">
-          <h2>Slice Fruits</h2>
-          <p>Snijd fruit, ontwijk vallen en speel nieuwe messen vrij.</p>
-          <a href="projecten.html#slice-fruits">Bekijk Slice Fruits</a>
-        </article>
-        <article class="card home-card">
-          <img class="project-image" src="afbeeldingen/pyroblox.png" alt="Afbeelding van Pyroblox">
-          <h2>Pyroblox</h2>
-          <p>Steek vuurwerk af en maak explosies.</p>
-          <a href="projecten.html#pyroblox">Bekijk Pyroblox</a>
-        </article>
-        <article class="card home-card">
-          <img class="project-image" src="afbeeldingen/dig-for-diamonds.png" alt="Afbeelding van Dig for Diamonds">
-          <h2>Dig for Diamonds</h2>
-          <p>Graaf naar diamanten en verbeter je houweel.</p>
-          <a href="projecten.html#dig-for-diamonds">Bekijk Dig for Diamonds</a>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div><a href="contact.html">Contact</a><br><a href="index.html#over-mij">Over mij</a></div>
-      <p>Copyright © 2026 Rayane</p>
-    </div>
-  </footer>
-
-  <!-- Deze melding is een voorbeeld voor het schoolproject. -->
-  <div id="cookie-box" class="cookie-box">
-    <div class="container cookie-inner">
-      <div>
-        <strong>Cookiekeuze</strong>
-        <p>Deze site gebruikt een cookie om je keuze te onthouden. Er zijn geen advertentiecookies.</p>
-      </div>
-      <div class="cookie-buttons">
-        <button id="cookie-reject" type="button">Weigeren</button>
-        <button id="cookie-accept" type="button">Accepteren</button>
-      </div>
-    </div>
-  </div>
+    </aside>
+    <main id="inhoud">
+        <section class="intro">
+            <div class="intro-tekst">
+                <p class="klein">MIJN PORTFOLIO / SOFTWARE DEVELOPER</p>
+                <h1>Hoi, ik ben <span>Rayane.</span></h1>
+                <p>Welkom op mijn portfolio. Ik zit in het eerste jaar van de opleiding Software Developer en leer websites maken met HTML en CSS.</p>
+                <p>Hier vind je wat ik maak en wat ik leer.</p>
+                <p>Naast school speel ik Call of Duty, maak ik games op Roblox en zit ik op voetbal.</p>
+                <a class="knop" href="projecten.html">Bekijk mijn projecten →</a>
+            </div>
+            <div class="naamvlak"><img id="portfolio-afbeelding" src="afbeeldingen/call-of-duty-banner.png" alt="Soldaat in een gamewereld"></div>
+        </section>
+        <section class="overzicht">
+            <article>
+                <div class="blok-icoon">01</div>
+                <h2>Mijn projecten</h2>
+                <p>Bekijk de HTML-opdrachten die ik voor school heb gemaakt.</p>
+                <a href="projecten.html">Naar mijn projecten</a>
+            </article>
+            <article>
+                <div class="blok-icoon">02</div>
+                <h2>Vaardigheden</h2>
+                <p>Bekijk met welke onderdelen van HTML ik al heb geoefend.</p>
+                <a href="vaardigheden.html">Naar mijn vaardigheden</a>
+            </article>
+            <article>
+                <div class="blok-icoon">03</div>
+                <h2>Contact</h2>
+                <p>Bekijk het contactformulier.</p>
+                <a href="contact.html">Naar contact</a>
+            </article>
+        </section>
+        <section class="uitgelicht">
+            <div>
+                <p class="klein">MIJN EIGEN GAME</p>
+                <h2>Dit is PyroBlox</h2>
+                <p>Ik ben de eigenaar van PyroBlox, een vuurwerkspel op Roblox. De game heeft meer dan 200.000 bezoeken en had op het drukste moment 1.600 spelers tegelijk.</p>
+                <a class="knop" href="projecten.html">Bekijk mijn game →</a>
+            </div>
+            <img src="afbeeldingen/roblox-vuurwerkdoos.png" alt="Vuurwerkdoos uit mijn game PyroBlox">
+        </section>
+        <section class="interesses">
+            <p class="klein">VRIJE TIJD</p>
+            <h2>Dit vind ik leuk</h2>
+            <div class="overzicht">
+                <article class="interesse-kaart poster">
+                    <img src="afbeeldingen/call-of-duty.png" alt="Call of Duty Black Ops">
+                    <div><h3>Call of Duty</h3><p>In mijn vrije tijd speel ik graag Call of Duty.</p></div>
+                </article>
+                <article class="interesse-kaart">
+                    <img src="afbeeldingen/roblox-vuurwerk.png" alt="Vuurwerk in mijn Roblox-game PyroBlox">
+                    <div><h3>Mijn game: PyroBlox</h3><p>Ik ben de eigenaar van PyroBlox, een vuurwerkspel op Roblox.</p></div>
+                </article>
+                <article class="interesse-kaart">
+                    <img src="afbeeldingen/roblox-vuurwerkdoos.png" alt="Vuurwerkdoos in mijn Roblox-game PyroBlox">
+                    <div><h3>Vuurwerk in PyroBlox</h3><p>In mijn game kun je verschillende soorten vuurwerk afsteken.</p></div>
+                </article>
+            </div>
+        </section>
+    </main>
+<footer><p>Gemaakt door Rayane &copy; 2026</p><a href="contact.html">Contact</a> | <a href="mailto:elaray724@gmail.com">elaray724@gmail.com</a></footer>
 </body>
 </html>

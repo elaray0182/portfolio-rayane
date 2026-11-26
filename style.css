@@ -1,184 +1,444 @@
-/* Algemene opmaak */
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
 body {
-  margin: 0;
-  background: #f4f3ef;
-  color: #26323c;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #17231a;
+    background: #f2f6ef;
 }
 
-.container {
-  width: 90%;
-  max-width: 1100px;
-  margin: 0 auto;
+body.dark-mode {
+    color: #f5f5fa;
+    background: #10141a;
 }
 
-a { color: #275b86; }
-button, input, textarea { font: inherit; }
-button { cursor: pointer; }
-
-/* Navigatie */
-.header { padding-top: 24px; }
-.header-inner {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  border: 1px solid #263e52;
-  background: #263e52;
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 7%;
+    border-bottom: 1px solid #2d3042;
 }
+
 .logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: white;
-  color: #263e52;
-  font-weight: bold;
-  text-decoration: none;
+    margin: 0;
+    width: 46px;
+    height: 46px;
+    line-height: 42px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    color: #c5f178;
+    border: 2px solid #c5f178;
+    border-radius: 50%;
 }
-.nav-links { display: flex; gap: 8px; }
-.nav-links a, .theme-button, .menu-button {
-  padding: 8px 14px;
-  border: 1px solid #8294a1;
-  background: #263e52;
-  color: white;
-  text-decoration: none;
-}
-.nav-links a:hover, .nav-links a[aria-current="page"] {
-  border-color: white;
-  background: white;
-  color: #263e52;
-}
-.theme-button { margin-left: auto; }
-.menu-button { display: none; }
 
-/* Introductie en afbeelding */
-.hero {
-  display: flex;
-  gap: 28px;
-  margin-top: 20px;
-  padding: 32px;
-  border: 1px solid #cbd3da;
-  background: white;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
 }
-.hero-text, .hero-image { flex: 1; min-width: 0; }
-.hero-text { padding-right: 8px; }
-.hero-image { position: relative; display: flex; align-items: center; }
-.hero-photo, .project-image, .game-image { display: block; width: 100%; height: auto; }
-#greeting { color: #586a78; font-size: 14px; }
-h1 { margin: 0 0 16px; color: #20394f; font-size: 36px; }
-h2 { margin: 0 0 16px; color: #20394f; font-size: 23px; }
-h3 { color: #20394f; font-size: 20px; }
-.button {
-  display: inline-block;
-  padding: 9px 16px;
-  border: 1px solid #365b78;
-  background: #365b78;
-  color: white;
-  text-decoration: none;
+
+nav a {
+    color: #f5f5fa;
+    text-decoration: none;
+    font-size: 15px;
 }
-.button:hover { background: #263e52; }
 
-/* Pagina's en projectblokken */
-.section {
-  margin-top: 20px;
-  padding: 24px;
-  border: 1px solid #cbd3da;
-  background: white;
+nav a:hover, nav a:focus {
+    color: #c5f178;
 }
-.home-projects { margin-top: 0; border-top: 0; }
-.cards { display: flex; gap: 16px; }
-.card {
-  flex: 1;
-  min-width: 0;
-  padding: 18px;
-  border: 1px solid #d5dde3;
-  background: white;
+
+main {
+    width: 86%;
+    max-width: 1100px;
+    margin: 52px auto 70px;
 }
-.home-card { display: flex; flex-direction: column; text-align: center; }
-.home-card a { margin-top: auto; }
-.card h2, .card h3 { margin: 16px 0 8px; }
-.card p { margin: 8px 0 14px; }
-.card a { font-weight: bold; }
-.page-title { padding: 36px 0 12px; }
-.project-list { display: flex; flex-direction: column; gap: 25px; }
-.project-row { display: flex; align-items: center; gap: 24px; padding-bottom: 25px; border-bottom: 1px solid #d5dde3; }
-.project-picture { flex: 3; }
-.project-info { flex: 2; }
-.project-info a { font-weight: bold; }
-.table-wrap { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; text-align: left; }
-th, td { padding: 12px; border: 1px solid #cbd3da; }
-th { background: #eef2f5; }
 
-/* Countdown */
-.countdown { margin-top: 20px; padding-top: 12px; border-top: 1px solid #dce3e8; }
-.countdown p { margin: 5px 0; color: #586a78; font-size: 14px; }
-.count-box { display: flex; gap: 16px; }
-.count-box span { font-size: 13px; }
-.count-box strong { font-size: 18px; }
-
-/* Contact */
-.contact-layout { display: flex; gap: 30px; }
-.contact-layout > div, .contact-form { flex: 1; }
-.contact-form label { display: block; margin-top: 12px; }
-.contact-form input, .contact-form textarea {
-  display: block;
-  width: 100%;
-  padding: 9px;
-  border: 1px solid #aebcc7;
-  background: white;
-  color: #26323c;
+#inhoud {
+    margin-top: 52px;
 }
-.contact-form button { margin-top: 15px; }
 
-/* Footer en cookiemelding */
-.footer { padding: 20px 0 24px; }
-.footer .container {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  padding: 16px 20px;
-  border: 1px solid #cbd3da;
-  background: white;
+h1, h2 {
+    line-height: 1.15;
 }
-.footer p { margin: 0; color: #586a78; }
-.cookie-box { padding: 16px 0; background: #e2e8ed; color: #26323c; }
-.cookie-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.cookie-inner p { margin: 5px 0; }
-.cookie-buttons { display: flex; gap: 8px; }
-.cookie-buttons button { padding: 8px 12px; border: 1px solid #91a2b0; background: white; color: #26323c; }
-[hidden] { display: none; }
 
-/* Donkere modus */
-body.dark { background: #1e252a; color: #f2f4f5; }
-body.dark .header-inner, body.dark .hero, body.dark .section, body.dark .footer .container { background: #2a3339; border-color: #58656e; }
-body.dark .card, body.dark th { background: #333e46; border-color: #58656e; }
-body.dark h1, body.dark h2, body.dark h3 { color: white; }
-body.dark #greeting, body.dark .countdown p, body.dark .footer p { color: #c6d1d9; }
-body.dark a { color: #b9dcfa; }
-body.dark .logo { color: #263e52; }
-body.dark .nav-links a { background: #2a3339; color: white; }
-body.dark .nav-links a:hover, body.dark .nav-links a[aria-current="page"] { background: #365b78; }
+h1 {
+    margin: 12px 0 20px;
+    font-size: 50px;
+}
 
-/* Op een klein scherm staan de onderdelen onder elkaar. */
-@media (max-width: 700px) {
-  .header-inner { flex-wrap: wrap; }
-  .menu-button { display: block; }
-  .nav-links { display: none; order: 4; width: 100%; flex-direction: column; }
-  .nav-links.open { display: flex; }
-  .hero, .cards, .project-row, .contact-layout, .cookie-inner { flex-direction: column; }
-  .project-picture, .project-info { width: 100%; }
-  .hero { padding: 20px; }
-  .hero-text { padding-right: 0; }
-  h1 { font-size: 30px; }
-  .section { padding: 20px; }
-  .count-box { flex-wrap: wrap; }
-  .footer .container { flex-direction: column; }
+h1 span {
+    color: #c5f178;
+}
+
+h2 {
+    font-size: 23px;
+}
+
+p {
+    color: #bdc8c5;
+}
+
+a {
+    color: #c5f178;
+}
+
+.intro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 32px;
+    margin-bottom: 48px;
+}
+
+.intro-tekst, .naamvlak {
+    flex: 1 1 260px;
+    min-width: 0;
+}
+
+.intro-tekst {
+    padding: 24px 8px 24px 0;
+}
+
+.klein {
+    color: #c5f178;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.knop {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    color: #10141a;
+    background: #c5f178;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.knop:hover {
+    background: #d9ffa0;
+}
+
+.naamvlak {
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid #393d54;
+    border-radius: 18px;
+    background: #202236;
+}
+
+.naamvlak img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.overzicht {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+article {
+    flex: 1;
+    min-width: 220px;
+    padding: 25px;
+    background: #1b2425;
+    border: 1px solid #354340;
+    border-radius: 16px;
+}
+
+article p {
+    min-height: 50px;
+}
+
+article a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+.blok-icoon {
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    text-align: center;
+    color: #c5f178;
+    background: #303b31;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.pagina {
+    position: relative;
+    padding: 34px;
+    background: #1b2425;
+    border: 1px solid #354340;
+    border-radius: 16px;
+}
+
+.pagina .overzicht article {
+    background: #202d2c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #46495b;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #304039;
+}
+
+form {
+    max-width: 500px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #62677d;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 14px;
+    padding: 10px 20px;
+    font: inherit;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 24px 7%;
+    border-top: 1px solid #354340;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0 auto 0 0;
+}
+
+footer a {
+    color: #d1d5e0;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    main {
+        margin-top: 30px;
+    }
+
+    #inhoud {
+        margin-top: 30px;
+    }
+
+    .pagina {
+        padding: 20px;
+    }
+
+}
+
+.interesses {
+    margin-top: 64px;
+}
+
+.interesses h2 {
+    margin: 8px 0 24px;
+    font-size: 32px;
+}
+
+.interesse-kaart {
+    padding: 0;
+    overflow: hidden;
+}
+
+.interesse-kaart img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background: #111;
+}
+
+.interesse-kaart div {
+    padding: 20px 24px;
+}
+
+.interesse-kaart h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.interesse-kaart p {
+    margin: 0;
+    min-height: 0;
+}
+
+@media (max-width: 600px) {
+    .interesses {
+        margin-top: 45px;
+    }
+
+    article {
+        min-width: 0;
+        flex-basis: 100%;
+    }
+
+}
+
+.game-project {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+    margin: 24px 0 48px;
+}
+
+.game-project img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 12px;
+}
+
+.game-project div {
+    flex: 1 1 240px;
+    min-width: 0;
+}
+
+.uitgelicht {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin-top: 70px;
+    padding: 30px;
+    background: #26372e;
+    border: 1px solid #425c48;
+    border-radius: 16px;
+}
+
+.uitgelicht div {
+    flex: 1 1 260px;
+}
+
+.uitgelicht h2 {
+    font-size: 32px;
+    margin: 8px 0 16px;
+}
+
+.uitgelicht img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .uitgelicht {
+        margin-top: 45px;
+        padding: 20px;
+    }
+
+}
+
+#thema-knop, #cookie-melding button {
+    margin: 0;
+    padding: 6px 12px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+}
+
+#thema-knop[aria-pressed="true"], #cookie-melding button:hover {
+    color: #10141a;
+    background: #c5f178;
+}
+
+#cookie-melding {
+    width: 86%;
+    max-width: 1100px;
+    margin: 22px auto 0;
+    padding: 14px 18px;
+    border: 1px solid #354340;
+    border-radius: 12px;
+    background: #1b2425;
+}
+
+#cookie-melding p {
+    margin: 0 0 10px;
+}
+
+body:not(.dark-mode) p, body:not(.dark-mode) nav a, body:not(.dark-mode) footer a {
+    color: #34463b;
+}
+
+body:not(.dark-mode) a, body:not(.dark-mode) h1 span, body:not(.dark-mode) .klein,
+body:not(.dark-mode) .logo, body:not(.dark-mode) nav a:hover, body:not(.dark-mode) nav a:focus {
+    color: #28541d;
+}
+
+body:not(.dark-mode) article, body:not(.dark-mode) .pagina,
+body:not(.dark-mode) #cookie-melding, body:not(.dark-mode) .naamvlak {
+    background: #ffffff;
+    border-color: #b8c8ba;
+}
+
+body:not(.dark-mode) .pagina .overzicht article, body:not(.dark-mode) .uitgelicht,
+body:not(.dark-mode) .blok-icoon, body:not(.dark-mode) th {
+    color: #27442b;
+    background: #e0ecdc;
+    border-color: #b8c8ba;
+}
+
+body:not(.dark-mode) header, body:not(.dark-mode) footer, body:not(.dark-mode) .logo {
+    border-color: #b8c8ba;
 }
 

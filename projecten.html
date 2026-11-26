@@ -1,92 +1,61 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projecten | Rayane</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projecten - Rayane</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
-  <!-- Het menu staat op elke pagina. -->
-  <header class="header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Rayane, naar de homepage">R</a>
-      <button id="menu-button" class="menu-button" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
-      <nav id="nav-links" class="nav-links" aria-label="Hoofdnavigatie">
-        <a href="index.html">Home</a>
-        <a href="vaardigheden.html">Vaardigheden</a>
-        <a href="projecten.html" aria-current="page">Projecten</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <button id="theme-button" class="theme-button" type="button" aria-label="Wissel tussen licht en donker" aria-pressed="false">☾</button>
+<body class="dark-mode">
+    <header>
+        <p class="logo">R</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="vaardigheden.html">Vaardigheden</a>
+            <a href="projecten.html">Projecten</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button id="thema-knop" type="button" aria-pressed="true" hidden>Donkere modus</button>
+    </header>
+    <main>
+<section class="pagina">
+<h1>Mijn projecten</h1>
+<section class="game-project">
+    <img id="portfolio-afbeelding" src="afbeeldingen/roblox-vuurwerkdoos.png" alt="Vuurwerkdoos in PyroBlox">
+    <div>
+        <p class="klein">MIJN ROBLOX-GAME</p>
+        <h2>PyroBlox: Fireworks</h2>
+        <p>Ik ben de eigenaar van PyroBlox. In deze Roblox-game kun je vuurwerk afsteken en samen met vrienden een vuurwerkshow maken.</p>
+        <p>De game heeft meer dan 200.000 bezoeken en had op het drukste moment 1.600 spelers tegelijk.</p>
+        <a href="https://www.roblox.com/games/93346039484604/PyroBlox-Fireworks">Bekijk PyroBlox op Roblox →</a>
     </div>
-  </header>
-
-  <main class="container">
-    <section class="page-title">
-      <h1>Mijn projecten</h1>
-      <p>Deze games heb ik gemaakt op Roblox.</p>
-    </section>
-
-    <section class="section">
-      <div class="project-list">
-        <article class="project-row" id="slice-fruits">
-          <div class="project-picture">
-            <img class="game-image" src="afbeeldingen/slice-fruits.png" alt="Screenshot van Slice Fruits">
-          </div>
-          <div class="project-info">
-            <h2>Slice Fruits</h2>
-            <p>Laat je mes door de lucht draaien, snijd fruit en ontwijk vallen. Verdien geld en speel nieuwe messen vrij.</p>
-            <a href="https://www.roblox.com/games/79659295652210/Slice-Fruits">Bekijk op Roblox</a>
-          </div>
-        </article>
-
-        <article class="project-row" id="pyroblox">
-          <div class="project-picture">
-            <img class="game-image" src="afbeeldingen/pyroblox.png" alt="Screenshot van Pyroblox">
-          </div>
-          <div class="project-info">
-            <h2>Pyroblox</h2>
-            <p>Steek vuurwerk af, maak explosies en verdien munten om groter vuurwerk vrij te spelen.</p>
-            <a href="https://www.roblox.com/games/93346039484604/Pyroblox">Bekijk op Roblox</a>
-          </div>
-        </article>
-
-        <article class="project-row" id="dig-for-diamonds">
-          <div class="project-picture">
-            <img class="game-image" src="afbeeldingen/dig-for-diamonds.png" alt="Screenshot van Dig for Diamonds">
-          </div>
-          <div class="project-info">
-            <h2>Dig for Diamonds</h2>
-            <p>Graaf naar diamanten, verkoop je vondsten en verbeter je houweel om nieuwe dieptes te ontdekken.</p>
-            <a href="https://www.roblox.com/games/74810254841537/Dig-For-Diamonds">Bekijk op Roblox</a>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div><a href="contact.html">Contact</a><br><a href="index.html#over-mij">Over mij</a></div>
-      <p>Copyright © 2026 Rayane</p>
-    </div>
-  </footer>
-
-  <!-- Deze melding is een voorbeeld voor het schoolproject. -->
-  <div id="cookie-box" class="cookie-box">
-    <div class="container cookie-inner">
-      <div>
-        <strong>Cookiekeuze</strong>
-        <p>Deze site gebruikt een cookie om je keuze te onthouden. Er zijn geen advertentiecookies.</p>
-      </div>
-      <div class="cookie-buttons">
-        <button id="cookie-reject" type="button">Weigeren</button>
-        <button id="cookie-accept" type="button">Accepteren</button>
-      </div>
-    </div>
-  </div>
+</section>
+<h2>Schoolopdrachten</h2>
+<p>Dit zijn opdrachten waarmee ik op school heb geoefend.</p>
+<div class="overzicht">
+<article>
+<h2>HTML-tabellen</h2>
+<p>Een pagina met gegevens in een tabel.</p>
+<a href="opdrachten/cijfers.html">Bekijk de tabel</a>
+</article>
+<article>
+<h2>Inschrijfformulier</h2>
+<p>Een formulier waarin je gegevens kunt invullen.</p>
+<a href="opdrachten/inschrijven.html">Bekijk het formulier</a>
+</article>
+<article>
+<h2>Nieuwspagina</h2>
+<p>Een nieuwspagina met een duidelijke indeling.</p>
+<a href="opdrachten/nieuws.html">Bekijk de nieuwspagina</a>
+</article>
+</div>
+</section>
+</main>
+<footer>
+<p>Gemaakt door Rayane &copy; 2026</p>
+<a href="contact.html">Contact</a> | <a href="mailto:elaray724@gmail.com">elaray724@gmail.com</a>
+</footer>
 </body>
 </html>
 

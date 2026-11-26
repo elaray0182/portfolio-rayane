@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../voorbeeld.css">
+    <title>Inschrijven voor een ICT-workshop</title>
+</head>
+<body>
+    <h1>Inschrijven voor een ICT-workshop</h1>
+    <p>Met dit formulier kun je je inschrijven voor een ICT-workshop. Vul je gegevens in en kies welke workshop je wilt volgen.</p>
+
+    <form>
+        <fieldset>
+            <legend>Persoonlijke gegevens</legend>
+            <p>
+                <label for="voornaam">Voornaam:</label>
+                <input type="text" id="voornaam" name="voornaam">
+            </p>
+            <p>
+                <label for="achternaam">Achternaam:</label>
+                <input type="text" id="achternaam" name="achternaam">
+            </p>
+            <p>
+                <label for="email">E-mailadres:</label>
+                <input type="email" id="email" name="email">
+            </p>
+            <p>
+                <label for="leeftijd">Leeftijd:</label>
+                <input type="number" id="leeftijd" name="leeftijd">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Workshop</legend>
+            <p>
+                <input type="radio" id="html" name="workshop" value="html">
+                <label for="html">Websites maken met HTML</label>
+            </p>
+            <p>
+                <input type="radio" id="css" name="workshop" value="css">
+                <label for="css">Websites vormgeven met CSS</label>
+            </p>
+            <p>
+                <input type="radio" id="javascript" name="workshop" value="javascript">
+                <label for="javascript">Programmeren met JavaScript</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Interesses</legend>
+            <p>
+                <input type="checkbox" id="webdevelopment" name="interesse" value="webdevelopment">
+                <label for="webdevelopment">Webdevelopment</label>
+            </p>
+            <p>
+                <input type="checkbox" id="games" name="interesse" value="games">
+                <label for="games">Games</label>
+            </p>
+            <p>
+                <input type="checkbox" id="apps" name="interesse" value="apps">
+                <label for="apps">Apps</label>
+            </p>
+            <p>
+                <input type="checkbox" id="ai" name="interesse" value="ai">
+                <label for="ai">Artificial Intelligence</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <label for="niveau">Opleidingsniveau:</label>
+            <select id="niveau" name="niveau">
+                <option value="mbo2">MBO 2</option>
+                <option value="mbo3">MBO 3</option>
+                <option value="mbo4">MBO 4</option>
+                <option value="hbo">HBO</option>
+            </select>
+        </p>
+        <p>
+            <label for="motivatie">Waarom wil je deze workshop volgen?</label><br>
+            <textarea id="motivatie" name="motivatie" rows="5" cols="40"></textarea>
+        </p>
+        <input type="submit" value="Inschrijven">
+    </form>
+<p><a href="../projecten.html">Terug naar portfolio</a></p>
+</body>
+</html>
