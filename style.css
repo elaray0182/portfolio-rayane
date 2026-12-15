@@ -442,3 +442,79 @@ body:not(.dark-mode) header, body:not(.dark-mode) footer, body:not(.dark-mode) .
     border-color: #b8c8ba;
 }
 
+
+
+/* Countdown in het midden van de header */
+/* Drie kolommen: logo | countdown | menu + knop */
+header:has(.countdown) {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+}
+
+.header-rechts {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.countdown {
+    text-align: center;
+}
+
+.countdown-titel {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.countdown-tijd {
+    margin: 2px 0 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #c5f178;
+    font-variant-numeric: tabular-nums;
+}
+
+body:not(.dark-mode) .countdown-tijd {
+    color: #27442b;
+}
+
+/* Hamburgermenu: alleen zichtbaar op mobiel */
+#menu-knop {
+    display: none;
+    margin: 0;
+    font-size: 24px;
+}
+
+@media (max-width: 600px) {
+    #menu-knop {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    nav.open {
+        display: flex;
+    }
+}
+
+/* Op een smal scherm: alles onder elkaar */
+@media (max-width: 900px) {
+    header:has(.countdown) {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .header-rechts {
+        justify-content: center;
+    }
+}

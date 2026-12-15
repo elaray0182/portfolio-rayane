@@ -10,13 +10,20 @@
 <body class="dark-mode">
     <header>
         <p class="logo">R</p>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="vaardigheden.html">Vaardigheden</a>
-            <a href="projecten.html">Projecten</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-        <button id="thema-knop" type="button" aria-pressed="true" hidden>Donkere modus</button>
+        <div class="countdown">
+            <p class="countdown-titel">Tijd tot mijn verjaardag</p>
+            <p id="countdown-tijd" class="countdown-tijd">--</p>
+        </div>
+        <div class="header-rechts">
+            <button id="menu-knop" type="button">&#9776;</button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="vaardigheden.html">Vaardigheden</a>
+                <a href="projecten.html">Projecten</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button id="thema-knop" type="button" aria-pressed="true" hidden>Donkere modus</button>
+        </div>
     </header>
     <aside id="cookie-melding" aria-label="Cookiemelding" hidden>
         <p>Deze site gebruikt een cookie om je keuze te onthouden.</p>
@@ -29,7 +36,7 @@
         <section class="intro">
             <div class="intro-tekst">
                 <p class="klein">MIJN PORTFOLIO / SOFTWARE DEVELOPER</p>
-                <h1>Hoi, ik ben <span>Rayane.</span></h1>
+                <h1 id="begroeting">Hoi, ik ben <span>Rayane</span></h1>
                 <p>Welkom op mijn portfolio. Ik zit in het eerste jaar van de opleiding Software Developer en leer websites maken met HTML en CSS.</p>
                 <p>Hier vind je wat ik maak en wat ik leer.</p>
                 <p>Naast school speel ik Call of Duty, maak ik games op Roblox en zit ik op voetbal.</p>
