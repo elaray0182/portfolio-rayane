@@ -1,45 +1,35 @@
+// Dark mode: aan en uit zetten met de knop
 const themaKnop = document.getElementById('thema-knop');
 
-if (localStorage.getItem('portfolio-thema') === 'licht') {
-    document.body.classList.remove('dark-mode');
-}
-
-themaKnop.setAttribute('aria-pressed', document.body.classList.contains('dark-mode'));
-themaKnop.hidden = false;
-
 themaKnop.addEventListener('click', function () {
-    const donker = document.body.classList.toggle('dark-mode');
-    const thema = donker ? 'donker' : 'licht';
-
-    localStorage.setItem('portfolio-thema', thema);
-    themaKnop.setAttribute('aria-pressed', donker);
-    console.log('Thema gekozen: ' + thema);
+    document.body.classList.toggle('dark-mode');
+    console.log('Dark mode aan of uit gezet');
 });
 
+// Cookiemelding: laten zien als je nog niet hebt geaccepteerd
 const cookieMelding = document.getElementById('cookie-melding');
 
-if (cookieMelding && !document.cookie.includes('portfolio_cookie=')) {
+if (cookieMelding) {
     const accepterenKnop = document.getElementById('cookie-accepteren');
     const sluitenKnop = document.getElementById('cookie-sluiten');
 
-    function sluitCookieMelding(keuze) {
-        document.cookie = 'portfolio_cookie=' + keuze + '; max-age=31536000; path=/; SameSite=Lax';
-        cookieMelding.hidden = true;
+    if (document.cookie.includes('cookies=ja') == false) {
+        cookieMelding.hidden = false;
     }
 
-    cookieMelding.hidden = false;
-
     accepterenKnop.addEventListener('click', function () {
-        sluitCookieMelding('ja');
+        document.cookie = 'cookies=ja; max-age=31536000';
+        cookieMelding.hidden = true;
         console.log('Cookies geaccepteerd');
     });
 
     sluitenKnop.addEventListener('click', function () {
-        sluitCookieMelding('nee');
+        cookieMelding.hidden = true;
         console.log('Cookiemelding gesloten');
     });
 }
 
+// Console: laten zien als de muis over het plaatje gaat
 const afbeelding = document.getElementById('portfolio-afbeelding');
 
 if (afbeelding) {

@@ -397,7 +397,7 @@ footer a {
     cursor: pointer;
 }
 
-#thema-knop[aria-pressed="true"], #cookie-melding button:hover {
+#thema-knop:hover, #cookie-melding button:hover {
     color: #10141a;
     background: #c5f178;
 }
