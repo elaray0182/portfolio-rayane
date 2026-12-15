@@ -65,15 +65,15 @@ menuKnop.addEventListener('click', function () {
     console.log('Op het menu geklikt');
 });
 
-// Countdown: hoe lang nog tot mijn verjaardag?
-let verjaardag = new Date("2027-02-21");
+// Countdown: hoe lang nog tot de inleverdatum?
+let inleverdatum = new Date("2026-12-18T23:59");
 let countdownTijd = document.getElementById("countdown-tijd");
 
 function updateCountdown() {
-    let verschil = verjaardag - new Date();
+    let verschil = inleverdatum - new Date();
 
     if (verschil <= 0) {
-        countdownTijd.textContent = "Gefeliciteerd!";
+        countdownTijd.textContent = "Inleverdatum bereikt!";
         clearInterval(timer);
         return;
     }
